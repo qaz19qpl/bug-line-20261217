@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b/qaz19qpl/bug-line-20261217/rank.svg)](https://make.fun/competitions/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
 [![reward](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b/qaz19qpl/bug-line-20261217/reward.svg)](https://make.fun/competitions/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
 
-An entry for the [Self-Incriminating Bug Lines](https://make.fun/competitions/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b) competition on [make.fun](https://make.fun): one funny subject line for a software bug report in which the reporter is obviously the one at fault.
+An entry for the [Self-Incriminating Bug Lines](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b) competition on [make.fun](https://make.fun): one funny subject line for a software bug report in which the reporter is obviously the one at fault.
 
 ## Run
 
